@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADSA Word Counter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Word Counter & Text Analyzer</h1>
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <main>
+    <textarea id="textInput" placeholder="Type or paste your text here..."></textarea>
+
+    <div class="button-group">
+      <button onclick="toUppercase()">UPPERCASE</button>
+      <button onclick="toLowercase()">lowercase</button>
+      <button onclick="capitalizeText()">Capitalize</button>
+      <button onclick="copyText()">Copy</button>
+      <button onclick="clearText()">Clear</button>
+      <button onclick="exportReport()">Export Report</button>
+    </div>
+
+    <section class="stats">
+      <h2>📊 Basic Statistics</h2>
+      <div class="grid">
+        <div>Words: <span id="wordCount">0</span></div>
+        <div>Characters: <span id="charCount">0</span></div>
+        <div>Sentences: <span id="sentenceCount">0</span></div>
+        <div>Paragraphs: <span id="paraCount">0</span></div>
+        <div>Reading Time: <span id="readTime">0 min</span></div>
+      </div>
+
+      <h2>🔍 Advanced Analysis</h2>
+      <div class="grid">
+        <div>Unique Words: <span id="uniqueCount">0</span></div>
+        <div>Avg Word Length: <span id="avgLength">0</span></div>
+        <div>Longest Word: <span id="longestWord">-</span></div>
+        <div>Readability Score: <span id="readability">-</span></div>
+      </div>
+
+      <h3>🏆 Top 10 Words</h3>
+      <ul id="freqList"></ul>
+
+      <h3>📈 Word Frequency Chart</h3>
+      <canvas id="wordChart"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by <b>Jatin & Lakshay</b> | ADSA Mini Project | Word Counter © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
