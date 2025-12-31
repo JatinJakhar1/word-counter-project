@@ -46,6 +46,11 @@ Word-Counter-Project/
 
 ---
 
+## 🌐 Live Website
+
+🔗 https://jatinjakhar1.github.io/word-counter-project/
+
+
 ## 👤 Author
 
 **Jatin Jakhar**  
